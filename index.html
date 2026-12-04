@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en-PK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ClickMind | Social Media Management, Video Editing & Digital Marketing</title>
+<meta name="description" content="ClickMind helps businesses in Pakistan with social media management, video editing, graphic design, branding and SEO. Contact us for a project quote.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0C1030">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ClickMind | Digital Marketing & Creative Services">
+<meta property="og:description" content="Social media management, video editing, graphic design, branding and SEO support for businesses in Pakistan.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ClickMind | Digital Marketing & Creative Services">
+<meta name="twitter:description" content="Social media management, video editing, graphic design, branding and SEO support for businesses in Pakistan.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap">
+<style>
+/* Layout: sticky nav, split hero with logo card, then alternating light/dark bands for services, work, packages, contact */
+:root{
+  --bg:#F6F7FC; --bg2:#FFFFFF; --fg:#10143A; --muted:#575D80; --line:#E1E4F1;
+  --blue:#1F4FD8; --purple:#7A2EBE; --orange:#F27A12; --navy:#0C1030; --navy-fg:#F2F3FF; --navy-muted:#A9AFD6;
+  --chip:#EAEDFB; --shadow:0 18px 40px -22px rgba(20,25,80,.35);
+  --display:'Sora','Segoe UI',system-ui,sans-serif; --body:'Inter','Segoe UI',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0A0D25; --bg2:#10143A; --fg:#EEF0FF; --muted:#A6ACD3; --line:#242A5C;
+  --blue:#6F94FF; --purple:#BC85F5; --orange:#FF9A3D; --navy:#060818; --navy-fg:#F2F3FF; --navy-muted:#A9AFD6;
+  --chip:#1A2050; --shadow:0 18px 40px -22px rgba(0,0,0,.7); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0A0D25; --bg2:#10143A; --fg:#EEF0FF; --muted:#A6ACD3; --line:#242A5C;
+  --blue:#6F94FF; --purple:#BC85F5; --orange:#FF9A3D; --navy:#060818; --navy-fg:#F2F3FF; --navy-muted:#A9AFD6;
+  --chip:#1A2050; --shadow:0 18px 40px -22px rgba(0,0,0,.7); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;
+  padding-block:0;padding-left:0;padding-right:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg2)}
+h1,h2,h3{font-family:var(--display);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:76px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--blue),var(--purple),var(--orange))}
+h2{font-size:clamp(28px,4.4vw,44px)}
+.lead{color:var(--muted);max-width:60ch;margin-top:14px;font-size:17px}
+.sec-head{margin-bottom:40px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:var(--body);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(110deg,var(--blue),var(--purple));color:#fff;box-shadow:0 12px 26px -12px rgba(80,50,200,.7)}
+.btn-ghost{border-color:var(--line);background:var(--bg2);color:var(--fg)}
+.btn-wa{background:#1FA855;color:#fff}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg2) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:800;font-size:21px}
+.brand img{width:40px;height:40px;border-radius:10px;object-fit:cover;object-position:center 40%;background:#fff}
+.brand b{color:var(--blue)} .brand span{color:var(--purple)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--fg)}
+.nav-cta{padding:10px 18px;font-size:14px}
+.menu-btn{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--fg);font-size:20px;cursor:pointer}
+@media(max-width:900px){
+  .menu-btn{display:block}.nav-cta{display:none}
+  nav{position:absolute;left:0;right:0;top:100%;background:var(--bg2);border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px max(16px,env(safe-area-inset-left,0px)) 16px}
+  nav li a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+}
+
+/* hero */
+.hero{padding-block:56px 70px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,122,18,.22),rgba(122,46,190,.14) 45%,transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero-grid>*{min-width:0}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--chip);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--blue);margin-bottom:22px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--orange);display:block}
+h1{font-size:clamp(34px,6vw,62px);font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--blue),var(--purple) 60%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18.5px;margin-top:22px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.kw span{font-size:13px;color:var(--muted);border:1px solid var(--line);background:var(--bg2);padding:6px 12px;border-radius:99px}
+.logo-card{position:relative;background:#fff;border-radius:28px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line);max-width:420px;margin-left:auto}
+.logo-card img{display:block;width:100%;height:auto;border-radius:16px}.logo-card.logo-missing::after{content:"ClickMind";display:grid;place-items:center;min-height:220px;border-radius:16px;background:#F6F7FC;color:#10143A;font:800 34px var(--display)}
+.float{position:absolute;background:var(--bg2);color:var(--fg);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600;box-shadow:var(--shadow);display:flex;gap:8px;align-items:center}
+.float small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+.float.f1{left:-26px;bottom:48px}.float.f2{right:-14px;top:30px}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .logo-card{margin:10px auto 0;max-width:340px}
+  .float.f1{left:-8px}.float.f2{right:-8px}
+}
+
+/* stats */
+.stats{background:var(--bg2);border-block:1px solid var(--line);padding-block:34px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat-grid>*{min-width:0}
+.stat b{display:block;font-family:var(--display);font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--blue);line-height:1.1}
+.stat span{font-size:14px;color:var(--muted)}
+@media(max-width:700px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc-grid>*{min-width:0}
+.svc{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:transform .2s ease,box-shadow .2s ease}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ico{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:var(--chip);color:var(--blue)}
+.ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:19px}
+.svc p{color:var(--muted);font-size:15px}
+.svc ul{margin:4px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.svc li{margin-bottom:3px}
+@media(max-width:960px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.svc-grid{grid-template-columns:1fr}}
+
+/* dark band */
+.band{background:var(--navy);color:var(--navy-fg)}
+.band .lead{color:var(--navy-muted)}
+.band .eyebrow{color:var(--orange)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps>*{min-width:0}
+.step{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:26px;background:rgba(255,255,255,.04)}
+.step::before{counter-increment:s;content:"Step " counter(s);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.step h3{font-size:19px;margin:10px 0 8px}
+.step p{color:var(--navy-muted);font-size:14.5px}
+.pay{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--navy-muted);font-size:15px}
+.pay b{color:var(--navy-fg)}
+.pay span{background:rgba(255,255,255,.08);border-radius:99px;padding:7px 14px;color:var(--navy-fg);font-weight:600;font-size:14px}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* case study */
+.case{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.case>*{min-width:0}
+.case ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.case li{display:flex;gap:12px;color:var(--muted);font-size:15.5px}
+.case li::before{content:"";flex:0 0 10px;height:10px;margin-top:8px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--orange))}
+.case-card{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.case-card h3{font-size:20px;margin-bottom:6px}
+.plat{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+.plat span{background:var(--chip);color:var(--blue);font-weight:600;font-size:13px;padding:6px 12px;border-radius:99px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mini div{border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;min-width:0}
+.mini b{display:block;font-family:var(--display);font-size:24px;color:var(--purple)}
+.mini span{font-size:12.5px;color:var(--muted)}
+@media(max-width:860px){.case{grid-template-columns:1fr}}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work-grid>*{min-width:0}
+.work{display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:26px;text-decoration:none;transition:background .2s ease,transform .2s ease}
+.work:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+.work h3{font-size:18px}
+.work p{color:var(--navy-muted);font-size:14.5px}
+.work em{font-style:normal;margin-top:auto;color:var(--orange);font-weight:600;font-size:14px;padding-top:8px}
+.work-cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.band .btn-ghost{background:transparent;color:var(--navy-fg);border-color:rgba(255,255,255,.28)}
+@media(max-width:960px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.work-grid{grid-template-columns:1fr}}
+
+/* packages */
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.pk-grid>*{min-width:0}
+.pk{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.pk.hot{border:2px solid var(--purple);box-shadow:var(--shadow);position:relative}
+.pk.hot::before{content:"Most chosen";position:absolute;top:-13px;left:26px;background:var(--purple);color:#fff;font-size:12px;font-weight:600;padding:4px 12px;border-radius:99px}
+.pk h3{font-size:22px}
+.pk .for{color:var(--muted);font-size:14.5px}
+.pk ul{list-style:none;padding:0;margin:4px 0 8px;display:grid;gap:9px;font-size:15px}
+.pk li{display:flex;gap:10px}
+.pk li::before{content:"✓";color:var(--blue);font-weight:700}
+.pk .btn{margin-top:auto}
+.note{margin-top:22px;color:var(--muted);font-size:14.5px}
+@media(max-width:960px){.pk-grid{grid-template-columns:1fr}.pk.hot{margin-top:10px}}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.about>*{min-width:0}
+.about p{color:var(--muted);margin-top:16px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.skills span{background:var(--bg2);border:1px solid var(--line);padding:7px 13px;border-radius:99px;font-size:13.5px}
+.tools{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px}
+.tools h3{font-size:18px;margin-bottom:14px}
+.tools dl{margin:0;display:grid;gap:14px}
+.tools dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:600}
+.tools dd{margin:4px 0 0;color:var(--muted);font-size:15px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:820px}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:4px 20px}
+summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:16.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--blue);line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);padding-bottom:18px;font-size:15.5px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.contact>*{min-width:0}
+.cl{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.cl a,.cl div{display:flex;align-items:center;gap:12px;color:var(--navy-fg);text-decoration:none;font-size:15.5px;overflow-wrap:anywhere}
+.cl .ci{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;flex:0 0 42px;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--orange)}
+.cl small{display:block;color:var(--navy-muted);font-size:12.5px}
+.form{background:var(--bg2);color:var(--fg);border-radius:22px;padding:30px;display:grid;gap:16px}
+.form h3{font-size:22px}
+.form label{display:grid;gap:6px;font-size:13.5px;font-weight:600}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;color:var(--fg);background:var(--bg);border:1.5px solid var(--line);border-radius:11px;padding:12px 14px;width:100%}
+.form textarea{min-height:96px;resize:vertical}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .two>*{min-width:0}
+.form small{color:var(--muted);font-size:12.5px}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+@media(max-width:480px){.form .two{grid-template-columns:1fr}.form{padding:22px}}
+
+/* footer */
+footer{background:var(--navy);color:var(--navy-muted);border-top:1px solid rgba(255,255,255,.1);padding-block:36px 44px;font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+.foot .soc{display:flex;flex-wrap:wrap;gap:8px}
+.foot .soc a{border:1px solid rgba(255,255,255,.2);padding:7px 14px;border-radius:99px;text-decoration:none;color:var(--navy-fg);font-size:13.5px}
+.foot .soc a:hover{background:rgba(255,255,255,.1)}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filters button{font:inherit;font-size:14px;font-weight:600;color:var(--navy-fg);background:transparent;border:1.5px solid rgba(255,255,255,.28);border-radius:99px;padding:8px 18px;cursor:pointer}
+.filters button.on{background:var(--orange);border-color:var(--orange);color:#1a0f00}
+.work .kind{align-self:flex-start;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+.xp{margin-top:30px}
+.xp h3{font-size:18px}
+.xp ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:16px}
+.xp li{border-left:3px solid var(--purple);padding-left:14px}
+.xp b{display:block;font-size:15.5px}
+.xp span{display:block;font-size:13px;color:var(--blue);font-weight:600}
+.xp p{margin:3px 0 0;color:var(--muted);font-size:14.5px}
+
+/* blog */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.blog-grid>*{min-width:0}
+.pcard{display:flex;flex-direction:column;gap:10px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.pcard .chip{align-self:flex-start;background:var(--chip);color:var(--blue);font-size:12px;font-weight:600;padding:4px 11px;border-radius:99px}
+.pcard h3{font-size:18.5px;line-height:1.25}
+.pcard p{color:var(--muted);font-size:14.5px}
+.pcard em{font-style:normal;margin-top:auto;padding-top:8px;color:var(--blue);font-weight:600;font-size:14px}
+@media(max-width:960px){.blog-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.blog-grid{grid-template-columns:1fr}}
+.article{max-width:740px;margin:0 auto;padding-block:52px 30px}
+.crumbs{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.crumbs a{color:var(--blue);text-decoration:none}
+.article h1{font-size:clamp(28px,5vw,44px);margin-bottom:14px}
+.ameta{display:flex;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:14px;margin-bottom:30px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.ameta .chip{background:var(--chip);color:var(--blue);font-weight:600;padding:2px 11px;border-radius:99px;font-size:12.5px}
+.article h2{font-size:clamp(22px,3.4vw,28px);margin:38px 0 12px}
+.article h3{font-size:19px;margin:24px 0 8px}
+.article p,.article li{font-size:17.5px;line-height:1.78}
+.article p{margin-bottom:16px}
+.article ul,.article ol{padding-left:24px;margin:0 0 18px}
+.article li{margin-bottom:8px}
+.cta-box{margin-top:44px;background:var(--navy);color:var(--navy-fg);border-radius:22px;padding:30px;display:grid;gap:14px}
+.cta-box h2{margin:0;font-size:24px;color:var(--navy-fg)}
+.cta-box p{color:var(--navy-muted);margin:0;font-size:16px}
+.cta-box .cta-row{margin-top:6px}
+.more{max-width:740px;margin:0 auto;padding-block:20px 70px}
+.more h2{font-size:22px;margin-bottom:16px}
+.more ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.more a{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:600;font-size:15.5px}
+.more a:hover{border-color:var(--blue)}
+</style>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="ClickMind home"><img src="logo.jpg" alt="" width="40" height="40" onerror="this.hidden=true"><span><b>Click</b><span>Mind</span></span></a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#casestudy">Case study</a></li>
+        <li><a href="#work">Portfolio</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contact">Get a free quote</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tag"><i></i> Digital marketing agency · Pakistan</div>
+      <h1>Social media, design and video that <em>win you clients</em></h1>
+      <p class="lead">ClickMind runs your social media management, graphic design and video editing in one place. We plan, create, publish and answer enquiries, so you can focus on running your business.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#contact">Get a free quote</a>
+        <a class="btn btn-ghost" href="#work">See our work</a>
+      </div>
+      <div class="kw" aria-label="What we do">
+        <span>Social media management</span><span>Reels and short-form video</span><span>Graphic design</span><span>Video editing</span><span>AI content creation</span><span>Branding</span>
+      </div>
+    </div>
+    <div class="logo-card">
+      <img src="logo.jpg" alt="ClickMind brand logo" width="376" height="280" onerror="this.hidden=true;this.parentElement.classList.add(&quot;logo-missing&quot;)">
+      <div class="float f1"><span>📈</span><div>Content that converts<small>Posts, reels, captions</small></div></div>
+      <div class="float f2"><span>🎬</span><div>Short-form video<small>Reels, TikToks and Shorts</small></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stat-grid">
+    <div class="stat"><b>Plan</b><span>Strategy and content calendars</span></div>
+    <div class="stat"><b>Create</b><span>Designs, reels and video edits</span></div>
+    <div class="stat"><b>Manage</b><span>Social media and community support</span></div>
+    <div class="stat"><b>Improve</b><span>SEO basics and performance reviews</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Services</div>
+      <h2>Everything your brand needs to show up online</h2>
+      <p class="lead">Pick one service or let us handle the whole presence. Every plan starts with your goals, your audience and the platforms where your customers spend time.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+        <h3>Social media management</h3>
+        <p>We run your accounts end to end, with a content plan, daily posting and replies to your audience.</p>
+        <ul><li>Content calendar and captions</li><li>Instagram, Facebook, TikTok, LinkedIn, X</li><li>Community management</li><li>Monthly performance review</li></ul>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></div>
+        <h3>Video editing</h3>
+        <p>Reels, TikToks and YouTube Shorts cut for attention, with captions, music and a clear hook in the first seconds.</p>
+        <ul><li>Reels and short-form edits</li><li>Subtitles and text animation</li><li>Promo and ad videos</li></ul>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div>
+        <h3>Graphic design</h3>
+        <p>Post designs, carousels, banners and ads made in Canva and Figma that look consistent across every platform.</p>
+        <ul><li>Post and carousel designs</li><li>Website and social banners</li><li>Ad creatives</li></ul>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Branding and logo design</h3>
+        <p>A clear visual identity with logo, colors and templates, so your business is recognised at a glance.</p>
+        <ul><li>Logo design</li><li>Color and font system</li><li>Brand templates</li></ul>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>AI content and copywriting</h3>
+        <p>Ideas, captions and visuals produced faster with AI tools, then edited by hand so they sound like you.</p>
+        <ul><li>Content ideas and scripts</li><li>AI-assisted images</li><li>Email marketing copy</li></ul>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
+        <h3>SEO, blogs and websites</h3>
+        <p>Keyword research, blog writing and on-page SEO, plus WordPress and Shopify website projects delivered with our team.</p>
+        <ul><li>Blog articles and topic plans</li><li>Keywords and on-page SEO</li><li>Website and Shopify design</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">How it works</div>
+      <h2>Four clear steps from message to results</h2>
+      <p class="lead">No guesswork. You always know what happens next, what it costs and when it will be ready.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Tell us your goals</h3><p>Share your business, your audience, preferred colors and the platforms you use.</p></div>
+      <div class="step"><h3>Get a clear quote</h3><p>We send a quotation, a timeline and a simple payment plan before any work starts.</p></div>
+      <div class="step"><h3>We create and publish</h3><p>We design, edit and schedule your content, and share progress in stages.</p></div>
+      <div class="step"><h3>Track and improve</h3><p>We check what performed best and plan what to post next.</p></div>
+    </div>
+    <div class="pay"><b>Simple payment plan:</b><span>40% advance</span><span>30% at 90% complete</span><span>30% on completion</span></div>
+  </div>
+</section>
+
+<section id="casestudy">
+  <div class="wrap case">
+    <div>
+      <div class="eyebrow">Case study</div>
+      <h2>How we built a software company's social presence</h2>
+      <p class="lead">WordbitX Software Company needed to look credible online and turn attention into client enquiries. We ran their social media as one brand across six platforms.</p>
+      <ul>
+        <li>Wrote a content strategy and SEO plan for the company website</li>
+        <li>Designed posts, banners and ad creatives in Canva</li>
+        <li>Created and published short-form videos and supported the other social accounts</li>
+        <li>Answered enquiries, sent quotes and payment plans, and closed website projects</li>
+      </ul>
+    </div>
+    <div class="case-card">
+      <h3>WordbitX · results at a glance</h3>
+      <p style="color:var(--muted);font-size:14.5px">Digital marketing and business development, July 2026 to present.</p>
+      <div class="plat"><span>TikTok</span><span>Instagram</span><span>Facebook</span><span>X</span><span>Threads</span><span>LinkedIn</span></div>
+      <div class="mini">
+        <div><b>Plan</b><span>Content strategy</span></div>
+        <div><b>Create</b><span>Design and video</span></div>
+        <div><b>Manage</b><span>Social channels</span></div>
+      </div>
+      <p class="note">Content covered websites, WordPress, Shopify, mobile apps and e-commerce.</p>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Portfolio</div>
+      <h2>Real work across video, design, branding and SEO</h2>
+      <p class="lead">Filter by what you need. Every item opens the live account, post or document so you can judge the quality yourself.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter portfolio">
+      <button type="button" class="on" data-f="all">All</button>
+      <button type="button" data-f="videos">Videos</button>
+      <button type="button" data-f="designs">Designs</button>
+      <button type="button" data-f="branding">Branding</button>
+      <button type="button" data-f="content">Content and SEO</button><button type="button" data-f="cta">More</button>
+    </div>
+    <div class="work-grid" id="workGrid">
+      <a class="work" data-cat="videos" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Video</span><h3>WordbitX short-form videos</h3><p>Short-form videos for WordbitX covering websites, WordPress, Shopify, mobile apps and e-commerce. Every video is linked in the portfolio.</p><em>View →</em></a>
+      <a class="work" data-cat="videos" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Video</span><h3>Facebook reels</h3><p>Four reels for the WordbitX Facebook page, edited with captions and a clear hook.</p><em>View →</em></a>
+      <a class="work" data-cat="designs" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Design</span><h3>Facebook post designs</h3><p>Designed posts that explain services and help keep the page visually consistent.</p><em>View portfolio collection →</em></a>
+      <a class="work" data-cat="videos" href="https://www.tiktok.com/@clickmind444" target="_blank" rel="noopener noreferrer"><span class="kind">Video</span><h3>ClickMind on TikTok</h3><p>Our own TikTok account with tips and short videos for business owners.</p><em>View →</em></a>
+      <a class="work" data-cat="designs" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Design</span><h3>Social media post designs</h3><p>WordbitX and ClickMind posts, developer education carousels and AI marketing social media posts, made in Canva.</p><em>View →</em></a>
+      <a class="work" data-cat="branding" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Branding</span><h3>Logo designs</h3><p>Logo and identity work for brands and campaigns.</p><em>View →</em></a>
+      <a class="work" data-cat="branding" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Branding</span><h3>Banners and covers</h3><p>Website and social media banners, including live account banners for WordbitX and hasabTech.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>Content strategy</h3><p>A plan for what to publish, where and why, written for the WordbitX website and social accounts.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>Website blogs</h3><p>Blog articles written for the company website.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>Website SEO</h3><p>Keyword research and on-page SEO for the website.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>Properties Pak: 25 blog topics</h3><p>A reader-friendly topic plan for property buyers, sellers, tenants and investors in Pakistan, grouped by what people search for.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>Properties Pak: website review</h3><p>A scored review of the portal against leading Pakistani property sites, ending with a 2-week, 30 to 60-day and 60 to 90-day action plan.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://www.linkedin.com/in/bushra-rajput-b520463a2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>SEO post on LinkedIn</h3><p>A live SEO strategy post published on the WordbitX company page.</p><em>View →</em></a>
+      <a class="work" data-cat="videos" href="https://www.tiktok.com/@wordbitx" target="_blank" rel="noopener noreferrer"><span class="kind">Video</span><h3>WordbitX on TikTok</h3><p>The WordbitX TikTok account, with the latest videos we create and publish for the company.</p><em>View →</em></a>
+      <a class="work" data-cat="content" href="https://www.linkedin.com/company/wordbitx/" target="_blank" rel="noopener noreferrer"><span class="kind">Content and SEO</span><h3>WordbitX on LinkedIn</h3><p>The WordbitX company page, with our latest posts, SEO content and announcements.</p><em>View →</em></a>
+      <a class="work" data-cat="cta" href="https://www.fiverr.com/s/43bZ7Zk" target="_blank" rel="noopener noreferrer"><span class="kind">Hire</span><h3>Hire us on Fiverr</h3><p>Prefer to order through a marketplace? Book a service on our Fiverr profile.</p><em>Open Fiverr →</em></a>
+      <a class="work" data-cat="cta" href="#contact"><span class="kind">Start</span><h3>Your project next</h3><p>Tell us what you need and we will reply with a plan, a timeline and a clear quote.</p><em>Start a project →</em></a>
+    </div>
+    <div class="work-cta">
+      <a class="btn btn-primary" href="https://simrar987-cpu.github.io/expBushraportfolio-/" target="_blank" rel="noopener noreferrer">Open full portfolio</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/clickmind444?gwpx=eHQ1cWJmYnRzMGxi" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/share/1DvUgZaDd4/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Packages</div>
+      <h2>Choose a starting point, then we tailor it</h2>
+      <p class="lead">Every business is different, so we quote after we understand your goals. These packages show what is typically included.</p>
+    </div>
+    <div class="pk-grid">
+      <article class="pk">
+        <h3>Starter</h3>
+        <p class="for">For new businesses that need a consistent look.</p>
+        <ul><li>1 to 2 platforms</li><li>Branded post designs</li><li>Captions and hashtags</li><li>Monthly content calendar</li></ul>
+        <a class="btn btn-ghost" href="#contact">Ask for a quote</a>
+      </article>
+      <article class="pk hot">
+        <h3>Growth</h3>
+        <p class="for">For brands that want steady posting and video.</p>
+        <ul><li>3 to 4 platforms</li><li>Reels and short video editing</li><li>Post, carousel and banner designs</li><li>Community replies</li><li>Monthly performance review</li></ul>
+        <a class="btn btn-primary" href="#contact">Ask for a quote</a>
+      </article>
+      <article class="pk">
+        <h3>Complete</h3>
+        <p class="for">For companies that want a full marketing team.</p>
+        <ul><li>All major platforms</li><li>Video, design and copywriting</li><li>Blogs and on-page SEO</li><li>Branding and templates</li><li>Enquiry handling and quotes</li></ul>
+        <a class="btn btn-ghost" href="#contact">Ask for a quote</a>
+      </article>
+    </div>
+    <p class="note">Prices depend on volume and platforms. You get a written quotation and timeline before you pay anything.</p>
+  </div>
+</section>
+
+<section id="about" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">About ClickMind</div>
+      <h2>Think different. Click smarter.</h2>
+      <p>ClickMind is led by Bushra, a digital marketer from Hyderabad, Sindh. She combines creativity with AI tools to turn ideas into content, campaigns and brands that get noticed.</p>
+      <p>Bushra holds a BA from the University of Sindh, Jamshoro, and has run social media, content and client communication for software and property brands. She works in English and Urdu.</p>
+      <div class="skills"><span>Social media marketing</span><span>Content creation</span><span>AI copywriting</span><span>Branding</span><span>Email marketing</span><span>Basic SEO</span><span>Shopify design</span></div>
+      <div class="xp">
+        <h3>Experience</h3>
+        <ol>
+          <li><b>Digital Marketing and Business Development</b><span>WordbitX Software Company · Jul 2026 to present</span><p>Runs six social accounts, creates content, answers client enquiries, sends quotes and closes website projects.</p></li>
+          <li><b>Social Media Marketing Intern</b><span>hasabTech · Mar to Aug 2026</span><p>Managed social platforms with a focus on TikTok, created posts, videos and captions, and analysed results.</p></li>
+          <li><b>Founder</b><span>ClickMind</span><p>AI-powered digital marketing education platform built for Pakistani learners.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="tools">
+      <h3>What we work with</h3>
+      <dl>
+        <div><dt>Design</dt><dd>Canva, Figma</dd></div>
+        <div><dt>Marketing</dt><dd>Meta Business Suite, Google Analytics, Google Ads, SEMrush, Mailchimp</dd></div>
+        <div><dt>Websites</dt><dd>WordPress, Shopify</dd></div>
+        <div><dt>AI</dt><dd>ChatGPT and other AI tools for ideas, copy and images</dd></div>
+        <div><dt>Languages</dt><dd>English, Urdu</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="blog" style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Blog</div>
+      <h2>Practical marketing guides are coming soon</h2>
+      <p class="lead">We are preparing useful guides for small businesses in Pakistan. Check back soon for published articles.</p>
+    </div>
+    <div class="blog-grid">
+      <article class="pcard"><span class="chip">Coming soon</span><h3>Social Media Management for Small Businesses</h3><p>A practical guide to planning content, managing platforms and building a consistent online presence.</p></article>
+      <article class="pcard"><span class="chip">Coming soon</span><h3>Instagram Reels or TikTok for Business?</h3><p>How to choose platforms and adapt short-form videos for your audience.</p></article>
+      <article class="pcard"><span class="chip">Coming soon</span><h3>Content Ideas for Small Businesses</h3><p>Simple ways to plan useful, engaging content throughout the month.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>Questions clients ask before they start</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Which platforms do you manage?</summary><p>Instagram, Facebook, TikTok, LinkedIn, X and Threads. We usually recommend two to four platforms that match where your customers are.</p></details>
+      <details><summary>How long does a project take?</summary><p>Design and content work starts quickly after the advance. A full website project usually takes about one month, and we share progress in stages.</p></details>
+      <details><summary>How do payments work?</summary><p>40% advance, 30% when the work is 90% complete and 30% after the project is fully finished.</p></details>
+      <details><summary>Do you use AI for content?</summary><p>Yes, for ideas, drafts and images. Every piece is then edited by a person so it fits your brand voice and facts are correct.</p></details>
+      <details><summary>Can I hire you for only video editing or only design?</summary><p>Yes. You can buy one service on its own, or combine services into a monthly package.</p></details>
+      <details><summary>How do I start?</summary><p>Fill in the form below or message us on WhatsApp. We reply with a plan, a timeline and a clear quote.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap contact">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>Let's grow your brand together</h2>
+      <p class="lead">Tell us about your project. We reply with a plan, a timeline and a clear quote.</p>
+      <ul class="cl">
+        <li><a href="https://wa.me/923113467896" target="_blank" rel="noopener noreferrer"><span class="ci">WA</span><span><small>WhatsApp and phone</small>0311 3467896</span></a></li>
+        <li><a href="mailto:shahrajput061@gmail.com"><span class="ci">@</span><span><small>Email</small>shahrajput061@gmail.com</span></a></li>
+        <li><a href="https://www.instagram.com/clickmind444?gwpx=eHQ1cWJmYnRzMGxi" target="_blank" rel="noopener noreferrer"><span class="ci">IG</span><span><small>Instagram</small>@clickmind444</span></a></li>
+        <li><a href="https://www.tiktok.com/@clickmind444" target="_blank" rel="noopener noreferrer"><span class="ci">TT</span><span><small>TikTok</small>@clickmind444</span></a></li>
+        <li><a href="https://www.facebook.com/share/1DvUgZaDd4/" target="_blank" rel="noopener noreferrer"><span class="ci">FB</span><span><small>Facebook</small>ClickMind page</span></a></li>
+        <li><a href="https://www.fiverr.com/s/43bZ7Zk" target="_blank" rel="noopener noreferrer"><span class="ci">FV</span><span><small>Fiverr</small>Hire us on Fiverr</span></a></li>
+        <li><a href="https://x.com/BushraRajpan4y" target="_blank" rel="noopener noreferrer"><span class="ci">X</span><span><small>X (Twitter)</small>@BushraRajpan4y</span></a></li>
+        <li><a href="https://www.linkedin.com/in/bushra-rajput-b520463a2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"><span class="ci">IN</span><span><small>LinkedIn</small>Bushra Rajput</span></a></li>
+      </ul>
+    </div>
+    <form class="form" id="leadForm" onsubmit="return false">
+      <h3>Start your project</h3>
+      <div class="two">
+        <label for="fName">Your name<input id="fName" name="name" type="text" placeholder="e.g. Ayesha Khan" autocomplete="name" maxlength="80" required></label>
+        <label for="fBiz">Business name<input id="fBiz" name="business" type="text" placeholder="e.g. Khan Boutique" maxlength="100"></label>
+      </div>
+      <div class="two">
+        <label for="fSvc">What do you need?
+          <select id="fSvc">
+            <option>Social media management</option>
+            <option>Video editing</option>
+            <option>Graphic design</option>
+            <option>Logo and branding</option>
+            <option>AI content and copywriting</option>
+            <option>SEO and blogs</option>
+            <option>Website or Shopify store</option>
+            <option>Full package</option>
+          </select>
+        </label>
+        <label for="fTime">Timeline
+          <select id="fTime"><option>As soon as possible</option><option>Within 1 month</option><option>Flexible</option></select>
+        </label>
+      </div>
+      <label for="fMsg">Project details<textarea id="fMsg" name="details" maxlength="1000" placeholder="Tell us about your business, your audience and your goals."></textarea></label>
+      <a class="btn btn-wa" id="waBtn" href="https://wa.me/923113467896" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+      <small>This opens WhatsApp with your message ready to send. Nothing is sent until you tap send there.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr">2026</span> ClickMind · Think Different · Hyderabad, Sindh, Pakistan</div>
+    <div class="soc">
+      <a href="https://www.instagram.com/clickmind444?gwpx=eHQ1cWJmYnRzMGxi" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@clickmind444" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://www.facebook.com/share/1DvUgZaDd4/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://x.com/BushraRajpan4y" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.fiverr.com/s/43bZ7Zk" target="_blank" rel="noopener noreferrer">Fiverr</a>
+      <a href="https://www.linkedin.com/in/bushra-rajput-b520463a2?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  if(btn && nav){btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(o));btn.setAttribute('aria-label',o?'Close menu':'Open menu')});}
+  if(nav && btn){nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Open menu')}});}
+  var fb=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('#workGrid .work');
+  fb.forEach(function(b){b.addEventListener('click',function(){
+    fb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.getAttribute('data-f');
+    cards.forEach(function(c){var k=c.getAttribute('data-cat');c.hidden=!(f==='all'||k===f)});
+  })});
+  var ids=['fName','fBiz','fSvc','fTime','fMsg'],wa=document.getElementById('waBtn');
+  function build(){
+    var v={};ids.forEach(function(i){v[i]=document.getElementById(i).value.trim()});
+    var t='Hello ClickMind, I would like a quote.\n'+
+      (v.fName?'Name: '+v.fName+'\n':'')+(v.fBiz?'Business: '+v.fBiz+'\n':'')+
+      'Service: '+v.fSvc+'\nTimeline: '+v.fTime+(v.fMsg?'\nDetails: '+v.fMsg:'');
+    wa.href='https://wa.me/923113467896?text='+encodeURIComponent(t);
+  }
+  ids.forEach(function(i){var el=document.getElementById(i);el.addEventListener('input',build);el.addEventListener('change',build)});
+  wa.addEventListener('click',function(e){
+    var name=document.getElementById('fName');
+    if(!name.value.trim()){e.preventDefault();name.setCustomValidity('Please enter your name.');name.reportValidity();name.addEventListener('input',function(){name.setCustomValidity('')},{once:true});}
+  });
+  build();
+  var year=document.getElementById('yr');if(year){year.textContent=new Date().getFullYear()}
+})();
+</script>
+
+</body></html>
